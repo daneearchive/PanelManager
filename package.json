@@ -27,7 +27,7 @@
     "bcrypt": "^5.1.1",
     "colors": "^1.4.0",
     "connect-flash": "^0.1.1",
-    "connect-session-sequelize": "^7.1.7",
+    "connect-session-sequelize": "^8.0.6",
     "dotenv": "^16.4.5",
     "express": "^4.21.1",
     "express-rate-limit": "^7.4.0",
